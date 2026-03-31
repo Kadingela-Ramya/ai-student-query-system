@@ -1,0 +1,18 @@
+CREATE TABLE students (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(50),
+    subject VARCHAR(30),
+    marks INT,
+    grade VARCHAR(2)
+);
+
+INSERT INTO students (name, subject, marks, grade)
+VALUES
+('Alice', 'Math', 85, 'A'),
+('Bob', 'Science', 78, 'B'),
+('Charlie', 'History', 92, 'A'),
+('David', 'Math', 65, 'C'),
+('Eve', 'Science', 88, 'A'),
+('Frank', 'English', 74, 'B'),
+('Grace', 'Math', 91, 'A'),
+('Helen', 'Science', 69, 'C');
